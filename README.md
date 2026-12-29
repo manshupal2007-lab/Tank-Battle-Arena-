@@ -17,3 +17,10 @@ A 2-player local multiplayer tank battle game built with **Python** and **Pygame
 - [AI Assistance](#ai-assistance)
 - [Troubleshooting](#troubleshooting)
 - [Future Improvements](#future-improvements)
+
+## About the Game
+
+Tank Battle Arena is a top-down tank combat game designed for two players sharing one keyboard. Players control red and blue tanks and compete while computer-controlled enemy tanks become more challenging as the levels progress.
+
+The game includes destructible obstacles, health and temporary power-ups, combo scoring, particle effects, synthesized sound effects, and a statistics system that saves match results locally.
+
