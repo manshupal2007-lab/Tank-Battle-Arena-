@@ -38,6 +38,65 @@ The game includes destructible obstacles, health and temporary power-ups, combo 
 - **Persistent statistics:** The game stores the high score, matches played, and player win counts in a local JSON file.
 - **Resizable window:** The game scales its display when the window is resized.
 
+## Game Statistics
+
+The game saves the following information in `tank_battle_stats.json`:
+
+- Highest score
+- Total matches played
+- Player 1 wins
+- Player 2 wins
+
+The statistics file is stored in the project directory so results can be loaded the next time the game starts.
+
+## AI Assistance
+
+This project was developed with assistance from **Claude AI**. AI assistance was used during the development process for ideas, code suggestions, debugging, and improving parts of the game. The project was reviewed and assembled by the author.
+
+## Troubleshooting
+
+**1. `ModuleNotFoundError: No module named 'pygame'`**
+
+Install Pygame:
+
+```bash
+python -m pip install pygame
+```
+
+**2. The game runs but there is no sound**
+
+- Install NumPy: `python -m pip install numpy`
+- Check that your computer's audio output is working.
+- Press `M` in the game to check the mute setting.
+- Some environments may not provide audio hardware; the game can continue without sound.
+
+**3. `ModuleNotFoundError` for a project module such as `game` or `tank`**
+
+Make sure all project `.py` files are in the same folder and start the game from that folder using `python main.py`.
+
+**4. The `python` command is not recognised**
+
+Install Python and make sure it is added to your system PATH. On Windows, you can also try:
+
+```bash
+py main.py
+```
+
+## Future Improvements
+
+Possible future enhancements include:
+
+- Sound and music settings.
+- More maps, levels, and power-ups.
+- Additional game modes.
+- Improved enemy AI and difficulty options.
+- Online multiplayer support.
+- A packaged executable for easier installation.
+
+---
+
+**Enjoy playing Tank Battle Arena!**
+
 
 ## Technologies and Requirements
 
@@ -204,4 +263,5 @@ tank-battle-arena/
 ```
 
 The statistics JSON file is generated/updated by the game when it saves match results. It is local game data, not required source code.
+
 
